@@ -32,6 +32,10 @@ hast_web only has a server class, `ws_server`. It open an websocket port to rece
   * Main thread start to receive new connections. 
   * Return: ( *void* )
 
+* **init** (*std::string* `port`, *short int unsigned* `max` = 0)
+  * Server build a Websocket port at `port` to receive connection. `max` stand for maximum amount of thread can this server use. Default is unlimit.
+  * Return: ( *bool* )
+
 * **done** (*const short int* `thread_index`)
   * Thread call this method when it are ready to be recycled. 
   * Return: ( *void* )
