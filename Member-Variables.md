@@ -25,10 +25,10 @@
 
 ## Public Member Variables (wss_server)
 
-* *std::function\<void(SSL *ssl)\>* **on_open**
+* *std::function\<void(SSL \*ssl)\>* **on_open**
   * This function is where a new connection come in. Usually, you set this members to a normal function (lambda function is no problem as well).
   * This member can be left to be unassigned. The server just won't do anything when it receive new connections.
-  * *SSL *ssl* is pointer of a SSL object that just connected.
+  * *SSL \*ssl* is pointer of a SSL object that just connected.
 
-* *std::vector\<SSL*\>* **socketfd**
+* *std::vector\<SSL\*\>* **socketfd**
   * The pointer of SSL object that this thread is processing with.
