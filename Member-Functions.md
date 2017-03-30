@@ -5,6 +5,23 @@
   * Parameter `thread_index` is the index of this thread, which is inherited from `execution` member variable.
   * Return: ( *bool* )
 
+* **partially_recv** (*const short int* `thread_index`)
+  * Thread enter this method to wait for messages, and receive them partially. Return `DONT_TEXT` if message is received and this message is the first one and also the last one.
+  * Return `CONTIN_TEXT` if there are more data behind the first one.
+  * Return `RECYCLE_THREAD` to notify program to recycle this thread.
+  * Parameter `thread_index` is the index of this thread, which is inherited from `execution` member variable.
+  * Return: ( *WebSocketFrameType* )
+
+* **more_recv** (*const short int* `thread_index`)
+  * Only work with `partially_recv()`.
+  * Receive more data of the request.
+  * Return `DONE_TEXT`, if this is the last part of the data.
+  * Return `CONTIN_TEXT`, if there are more data coming.
+  * Return `NO_MESSAGE`, if there is no data coming.
+  * Return `ERROR_FRAME`, if something wrong during receiving data.
+  * Parameter `thread_index` is the index of this thread, which is inherited from `execution` member variable.
+  * Return: ( *WebSocketFrameType* )
+
 * **start_accept** ()
   * Main thread start to receive new connections. 
   * Return: ( *void* )
