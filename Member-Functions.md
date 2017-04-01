@@ -27,7 +27,7 @@
   * Return: ( *void* )
 
 * **done** (*const short int* `thread_index`)
-  * Thread call this method when it are ready to be recycled. 
+  * Thread call this method when it is ready to be recycled. 
   * Parameter `thread_index` is the index of this thread, which is inherited from `execution` member variable.
   * Return: ( *void* )
 
