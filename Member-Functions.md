@@ -1,9 +1,9 @@
 ## Member Functions
 
 * **msg_recv** (*const short int* `thread_index`)
-  * Thread enter this method to wait for messages. Return `true` if message is received, return `false` if this thread should be recycled. 
+  * Thread enter this method to wait for messages. Return `DONE_TEXT` if string message is received, return `DONE_BINARY` is binary message is received, and return `RECYCLE_THREAD` if this thread should be recycled. 
   * Parameter `thread_index` is the index of this thread, which is inherited from `execution` member variable.
-  * Return: ( *bool* )
+  * Return: ( *WebSocketFrameType* )
 
 * **partially_recv** (*const short int* `thread_index`)
   * Thread enter this method to wait for messages, and receive them partially. Return `DONT_TEXT` if message is received and this message is the first one and also the last one.
